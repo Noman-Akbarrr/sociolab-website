@@ -56,7 +56,7 @@ export function InvoicesTab({
         body: JSON.stringify({
           number: createForm.number.trim() || undefined,
           amount,
-          currency: "PKR",
+          currency: "USD",
           dueDate: createForm.dueDate,
           status: createForm.status,
         }),
@@ -150,7 +150,7 @@ export function InvoicesTab({
               />
             </div>
             <div>
-              <label className="mb-1 block text-xs font-medium text-gray-600">Amount (PKR) *</label>
+              <label className="mb-1 block text-xs font-medium text-gray-600">Amount (USD) *</label>
               <input
                 type="number"
                 className={inputCls}

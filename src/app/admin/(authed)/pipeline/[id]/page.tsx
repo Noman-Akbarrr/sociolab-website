@@ -164,7 +164,7 @@ function DealCard({
           </div>
           <div className="mb-2 text-xs text-gray-500">{deal.company?.name ?? "—"}</div>
           <div className="flex items-center justify-between">
-            <span className="text-sm font-semibold text-gray-800">Rs. {deal.value.toLocaleString()}</span>
+            <span className="text-sm font-semibold text-gray-800">${deal.value.toLocaleString()}</span>
             <div className="flex items-center gap-1.5">
               {deal.owner && (
                 <div className="flex h-5 w-5 items-center justify-center rounded-full bg-gray-100 text-[8px] font-medium text-gray-600">
@@ -528,7 +528,7 @@ export default function PipelineDetailPage() {
             <p className="mt-0.5 text-sm text-gray-500">
               {pipeline.description ? `${pipeline.description} · ` : ""}
               <span className="font-semibold text-gray-800">{pipeline.deals.length}</span> deals ·{" "}
-              <span className="font-semibold text-gray-800">Rs. {totalValue.toLocaleString()}</span> total
+              <span className="font-semibold text-gray-800">${totalValue.toLocaleString()}</span> total
             </p>
           </div>
         </div>
@@ -605,7 +605,7 @@ export default function PipelineDetailPage() {
                   </div>
                   <div className="flex items-center gap-1">
                     <span className="text-xs font-medium mr-1 opacity-80">
-                      Rs. {stageValue.toLocaleString()}
+                      ${stageValue.toLocaleString()}
                     </span>
                     {managesSales && stageIdx > 0 && (
                       <StageIconButton
@@ -824,7 +824,7 @@ export default function PipelineDetailPage() {
                 </select>
               </div>
               <div>
-                <label className="block text-sm font-medium text-gray-700 mb-1">Value (PKR)</label>
+                <label className="block text-sm font-medium text-gray-700 mb-1">Value (USD)</label>
                 <input
                   type="number"
                   value={dealForm.value}

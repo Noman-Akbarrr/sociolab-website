@@ -91,7 +91,7 @@ export function DashboardView() {
         ...(showDeals
           ? [
               { label: "Total Deals", value: stats.totalDeals, icon: "deals", color: "#FF5500", bg: "#FFF3E0" },
-              { label: "Pipeline Value", value: `Rs. ${(stats.pipelineValue / 1000).toFixed(0)}K`, icon: "pipeline", color: "#FF5500", bg: "#FFF3E0" },
+              { label: "Pipeline Value", value: `$${(stats.pipelineValue / 1000).toFixed(0)}K`, icon: "pipeline", color: "#FF5500", bg: "#FFF3E0" },
             ]
           : []),
         ...(showProjects
@@ -161,7 +161,7 @@ export function DashboardView() {
                     <span className="text-xs text-gray-400">{deal.company?.name ?? "—"}</span>
                   </div>
                   <div className="text-right">
-                    <span className="text-sm font-medium text-gray-700 block">Rs. {deal.value.toLocaleString()}</span>
+                    <span className="text-sm font-medium text-gray-700 block">${deal.value.toLocaleString()}</span>
                     <span
                       className="text-[10px] font-medium px-2 py-0.5 rounded-full"
                       style={{ backgroundColor: (deal.stage?.color ?? "#9CA3AF") + "20", color: deal.stage?.color ?? "#9CA3AF" }}

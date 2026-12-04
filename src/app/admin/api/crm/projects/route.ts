@@ -46,7 +46,7 @@ export async function POST(req: Request) {
         startDate: startDate ? new Date(startDate) : null,
         endDate: endDate ? new Date(endDate) : null,
         budget: budget ?? null,
-        currency: "PKR",
+        currency: "USD",
         description: description || null,
       },
       include: {

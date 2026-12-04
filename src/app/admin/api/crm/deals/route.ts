@@ -91,7 +91,7 @@ export async function POST(req: Request) {
         pipelineId,
         stageId,
         value: value ?? 0,
-        currency: "PKR",
+        currency: "USD",
         ownerId: finalOwnerId,
         priority: priority || "medium",
         source: source || null,

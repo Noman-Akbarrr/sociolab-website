@@ -81,7 +81,7 @@ export const inputCls =
 
 export function money(value: number | null | undefined): string {
   if (value === null || value === undefined) return "—";
-  return `Rs. ${Math.round(value).toLocaleString()}`;
+  return `$${Math.round(value).toLocaleString()}`;
 }
 
 export function shortDate(value: string | null | undefined): string {

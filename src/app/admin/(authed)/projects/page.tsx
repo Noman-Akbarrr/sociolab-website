@@ -248,7 +248,7 @@ export default function ProjectsPage() {
                           : "—"}
                       </td>
                       <td className="px-4 py-3 text-sm font-medium text-gray-800">
-                        {p.budget != null ? `Rs. ${p.budget.toLocaleString()}` : "—"}
+                        {p.budget != null ? `$${p.budget.toLocaleString()}` : "—"}
                       </td>
                       <td className="px-4 py-3 text-right">
                         <div className="flex items-center justify-end gap-1">
@@ -398,7 +398,7 @@ export default function ProjectsPage() {
                   </div>
                 </div>
                 <div>
-                  <label className="block text-xs font-medium text-gray-600 mb-1">Budget (PKR)</label>
+                  <label className="block text-xs font-medium text-gray-600 mb-1">Budget (USD)</label>
                   <input
                     type="number"
                     value={form.budget}

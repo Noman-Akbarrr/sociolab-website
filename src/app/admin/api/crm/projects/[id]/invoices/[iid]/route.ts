@@ -45,7 +45,7 @@ export async function PATCH(
     if (data.status && before.status !== invoice.status) {
       log.push(
         invoice.status === "paid"
-          ? `Payment received for ${invoice.number}: Rs. ${invoice.amount.toLocaleString()}`
+          ? `Payment received for ${invoice.number}: $${invoice.amount.toLocaleString()}`
           : `Invoice ${invoice.number} status: ${STATUS_LABELS[before.status] ?? before.status} → ${STATUS_LABELS[invoice.status] ?? invoice.status}`
       );
     }

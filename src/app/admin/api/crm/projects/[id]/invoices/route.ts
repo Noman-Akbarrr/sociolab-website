@@ -49,7 +49,7 @@ export async function POST(
         projectId: id,
         number,
         amount,
-        currency: body.currency || "PKR",
+        currency: body.currency || "USD",
         status: body.status || "draft",
         dueDate: new Date(body.dueDate),
       },
@@ -59,7 +59,7 @@ export async function POST(
     await prisma.activity.create({
       data: {
         type: "invoice-created",
-        subject: `Invoice ${invoice.number} created: Rs. ${amount.toLocaleString()}`,
+        subject: `Invoice ${invoice.number} created: $${amount.toLocaleString()}`,
         body: `Due ${invoice.dueDate.toISOString().slice(0, 10)}`,
         userId: user?.id ?? null,
         projectId: id,

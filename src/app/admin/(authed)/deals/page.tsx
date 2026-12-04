@@ -214,7 +214,7 @@ export default function DealsPage() {
                     <span className="text-sm font-medium text-gray-800">{deal.title}</span>
                   </td>
                   <td className="px-4 py-3 text-sm text-gray-600">{deal.company?.name ?? "—"}</td>
-                  <td className="px-4 py-3 text-sm font-medium text-gray-800">Rs. {(deal.value ?? 0).toLocaleString()}</td>
+                  <td className="px-4 py-3 text-sm font-medium text-gray-800">${(deal.value ?? 0).toLocaleString()}</td>
                   <td className="px-4 py-3">
                     <span
                       className="text-[10px] font-medium px-2 py-0.5 rounded-full"
@@ -337,7 +337,7 @@ export default function DealsPage() {
               </div>
               <div className="grid grid-cols-2 gap-3">
                 <div>
-                  <label className="block text-xs font-medium text-gray-700 mb-1">Value (PKR)</label>
+                  <label className="block text-xs font-medium text-gray-700 mb-1">Value (USD)</label>
                   <input type="number" value={form.value} onChange={(e) => setForm({ ...form, value: e.target.value })}
                     placeholder="0" className="w-full px-3 py-2 text-sm rounded-md border border-gray-200 focus:outline-none focus:border-[#FF5500]" />
                 </div>

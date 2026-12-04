@@ -46,7 +46,7 @@ const editableFields: { key: keyof DealRecord; label: string }[] = [
 
 async function displayValue(key: keyof DealRecord, value: unknown): Promise<string> {
   if (value === null || value === undefined || value === "") return "—";
-  if (key === "value") return `Rs. ${Number(value).toLocaleString()}`;
+  if (key === "value") return `$${Number(value).toLocaleString()}`;
   if (key === "probability") return `${value}%`;
   if (key === "expectedClose" || key === "closedAt") {
     return new Date(value as string).toLocaleDateString("en-GB");

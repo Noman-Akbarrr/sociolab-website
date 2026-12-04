@@ -334,7 +334,7 @@ export function DealPanel({ dealId, stages, onClose, onSaved, onDeleted }: DealP
                     {loading ? "Loading…" : deal?.title ?? "Deal"}
                   </h2>
                   <p className="mt-0.5 text-sm text-gray-500">
-                    {deal?.company?.name ?? "No company"} · Rs. {(deal?.value ?? 0).toLocaleString()}
+                    {deal?.company?.name ?? "No company"} · ${(deal?.value ?? 0).toLocaleString()}
                   </p>
                 </div>
                 <button
@@ -407,7 +407,7 @@ export function DealPanel({ dealId, stages, onClose, onSaved, onDeleted }: DealP
                         </div>
 
                         <div className="grid grid-cols-2 gap-3">
-                          <Field label="Value (PKR)">
+                          <Field label="Value (USD)">
                             <input
                               type="number"
                               min={0}

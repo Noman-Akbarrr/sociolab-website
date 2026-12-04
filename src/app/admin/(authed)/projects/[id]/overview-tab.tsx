@@ -180,7 +180,7 @@ export function OverviewTab({
           </div>
 
           <div>
-            <label className="mb-1 block text-xs font-medium text-gray-600">Budget (what we charge, Rs.)</label>
+            <label className="mb-1 block text-xs font-medium text-gray-600">Budget (what we charge, USD)</label>
             <input
               type="number"
               className={inputCls}
@@ -192,7 +192,7 @@ export function OverviewTab({
 
           {!readOnly && (
             <div>
-              <label className="mb-1 block text-xs font-medium text-gray-600">Internal cost (what it costs us, Rs.)</label>
+              <label className="mb-1 block text-xs font-medium text-gray-600">Internal cost (what it costs us, USD)</label>
               <input
                 type="number"
                 className={inputCls}
